@@ -1,0 +1,13 @@
+cargo = (input("Qual seu cargo?:"))
+
+
+if cargo == "Analista":
+    print ("Você tem acesso nos dias: segunda, terça, quinta e sexta.")
+elif cargo == "Estágiario":
+    print ("Você tem acesso de segunda à sexta, somente.")
+elif cargo == "Gerente":
+    print ("Você tem acesso nos de segunda á sábado.")
+elif cargo == "Chefe":
+    print ("Você tem acesso todos os dias.")
+else:
+    print ("Você não trabalha aqui, não tem acesso")
